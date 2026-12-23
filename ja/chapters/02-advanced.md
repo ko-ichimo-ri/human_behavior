@@ -1,9 +1,9 @@
 ---
 layout: default
-title: 第2章 - 応用編(準備中)
+title: 第2章 - 拡張編(準備中)
 ---
 
-# 第2章：応用編
+# 第2章：拡張編
 
 <!-- ここにコンテンツを追加してください -->
 [基礎編](https://ko-ichimo-ri.github.io/human_behavior/ja/chapters/01-basics.html)で拾いきれなかったトピックを書いています。まずは[基礎編](https://ko-ichimo-ri.github.io/human_behavior/ja/chapters/01-basics.html)をご覧ください。

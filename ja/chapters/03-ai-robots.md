@@ -6,7 +6,7 @@ title: 第3章 - AI・ロボット時代の生き方(準備中)
 # 第3章：AI・ロボット時代の生き方
 
 <!-- ここにコンテンツを追加してください -->
-[基礎編](https://ko-ichimo-ri.github.io/human_behavior/ja/chapters/01-basics.html)と[応用編](https://ko-ichimo-ri.github.io/human_behavior/ja/chapters/02-advanced.html)を元に2026年以降におこる激動のAI・ロボット時代の生き方について考える。
+[基礎編](https://ko-ichimo-ri.github.io/human_behavior/ja/chapters/01-basics.html)と[拡張編](https://ko-ichimo-ri.github.io/human_behavior/ja/chapters/02-advanced.html)を元に2026年以降におこる激動のAI・ロボット時代の生き方について考える。
 
 **(すべて準備中)**
 
@@ -349,7 +349,7 @@ AIの管理能力が人間を上回ったとき、AIに管理職をしてほし�
 
 本文
 - [基礎編](https://ko-ichimo-ri.github.io/human_behavior/ja/chapters/01-basics.html)
-- [応用編](https://ko-ichimo-ri.github.io/human_behavior/ja/chapters/02-advanced.html)
+- [拡張編](https://ko-ichimo-ri.github.io/human_behavior/ja/chapters/02-advanced.html)
 
 洗練される前のもの
 - [アイデア集](https://github.com/ko-ichimo-ri/poem/blob/main/human_behavior/memo/strategy.md)

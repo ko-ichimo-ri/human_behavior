@@ -336,7 +336,7 @@ MECEであることを確認しましょう。まず「入出力」「処理」�
 
 また今回の「人間活動の分類」は、抽象的に全体を俯瞰し、その中で位置づけたことが大きな成果でした。おかげで「定義の明確化」「新たな問いの創出」「人間以外への拡張」を実現できました。
 
-今回の章で触れたかった細かいトピックは[応用編](https://ko-ichimo-ri.github.io/human_behavior/ja/chapters/02-advanced.html)に記載していきます。また[AI・ロボット時代の生き方](https://ko-ichimo-ri.github.io/human_behavior/ja/chapters/03-ai-robots.html)では[基礎編](https://ko-ichimo-ri.github.io/human_behavior/ja/chapters/01-basics.md)・[応用編](https://ko-ichimo-ri.github.io/human_behavior/ja/chapters/02-advanced.html)を元にAI・ロボット時代の生き方について考察していきます。
+今回の章で触れたかった細かいトピックは[拡張編](https://ko-ichimo-ri.github.io/human_behavior/ja/chapters/02-advanced.html)に記載していきます。また[AI・ロボット時代の生き方](https://ko-ichimo-ri.github.io/human_behavior/ja/chapters/03-ai-robots.html)では[基礎編](https://ko-ichimo-ri.github.io/human_behavior/ja/chapters/01-basics.md)・[拡張編](https://ko-ichimo-ri.github.io/human_behavior/ja/chapters/02-advanced.html)を元にAI・ロボット時代の生き方について考察していきます。
 
 今回のアイデアを洗練させる前に書きかけていたエッセイは[こちら](https://github.com/ko-ichimo-ri/poem/blob/main/human_behavior/essay.md)。書きたいことがまとまらず頓挫しましたが、アイデアは豊富です。さらにメモ書き程度の[アイデア集](https://github.com/ko-ichimo-ri/poem/blob/main/human_behavior/memo/strategy.md)もあります。人が読めるようなものじゃないですがご興味があればお読みください。
 
@@ -346,7 +346,7 @@ MECEであることを確認しましょう。まず「入出力」「処理」�
 
 ## おまけ
 
-応用編では下記のようなものを予定していますが準備中です。
+拡張編では下記のようなものを予定していますが準備中です。
 - 「人間活動の分類」を元に「学問」をMECEに分類し、勉強を始めやすくする。
 - 存在とは何か。それは「主体」と「入出力」あるいは「主体」と「処理」の間を媒介するもの。
   - 机の上のチョコレートは物理的に動かさないと変わらないが、私のチョコレートは通念を疎通によって変更するだけで変わる！
@@ -373,7 +373,7 @@ MECEであることを確認しましょう。まず「入出力」「処理」�
 ## 関連ページ
 
 本文
-- [応用編](https://ko-ichimo-ri.github.io/human_behavior/ja/chapters/02-advanced.html)
+- [拡張編](https://ko-ichimo-ri.github.io/human_behavior/ja/chapters/02-advanced.html)
 - [AI・ロボット時代の生き方](https://ko-ichimo-ri.github.io/human_behavior/ja/chapters/03-ai-robots.html)
 
 洗練される前のもの
